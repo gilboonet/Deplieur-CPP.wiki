@@ -114,8 +114,28 @@ Cette option permet de modifier la hauteur des languettes.
 - J'utilise Wings3d qui est un logiciel de modélisation 3d simple d'utilisation.
 - Il est utile d'abord pour mettre le modèle 3d à l'échelle dont j'ai besoin, puis pour répartir le modèle en pièces par coloriage de facettes.
 
-## Détermination de l'échelle du modèle 3d
+## Détermination des dimensions du modèle 3d
+- Créer une boite englobante (menu Tools/Boite englobante/Boite englobante, OK)
+- Passer en mode de sélection par corps
+- Sélectionner le volume
+- Mettre à l'échelle la boite englobante à la sélection (menu Tools/Boite englobante/menu éponyme)
+- Visualiser les dimensions (menu Tools, Boite englobante, Boite englobante)
 
 ## Changement d'échelle du modèle 3d
+- Sélectionner le volume
+- Accéder à la boite englobante et changer une valeur (par exemple Y = 200 pour hauteur 20 cm)
+- Répercuter le changement (menu Tools, Boite englobante, mettre à l'échelle... proportionnellement, choisir Y)
+
 
 ## Répartition du modèle en pièces
+- Une pièce est un ensemble de facettes contiguës de la même couleur
+- Passer en mode de sélection par facette
+- Ouvrir la fenêtre Palette
+- Sélectionner des facettes, cliquer sur une couleur
+- Continuer jusqu'à avoir autant de pièces que nécessaire.
+
+- Malheureusement le format .obj ne prend pas en compte les couleurs de facette, mais uniquement leurs matériaux, il faut donc convertir ces couleurs en matériaux, ce qui se fait ainsi : 
+  - Passer en mode de sélection par corps
+  - Sélectionner le volume
+  - Faire clic droit, propriétés de sommet, couleurs en matériaux
+  - exporter au format .obj en cochant l'option pour avoir 1 groupe par matériau.
