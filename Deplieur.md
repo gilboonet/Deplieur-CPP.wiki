@@ -89,8 +89,10 @@ Cette option permet de modifier la hauteur des languettes.
   - Tourner  1° Gauche : ALT + Page :arrow_up:
 
 # Edition Graphique
+- L'édition graphique se fait à la souris et/ou au clavier
+
+## Déplacer ou Tourner une pièce
 ![deplieur-doc-editSelectionDeplacer](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/66445cc0-6d92-4046-8bae-eca730d55acd)
-- L'édition graphique se fait à la souris.
 - Pour déplacer ou tourner une pièce il faut d'abord la sélectionner en cliquant sur son n° (qui est au centre de la pièce et en bleu).
 - Pour déplacer la pièce sélectionnée, il suffit de faire glisser la souris en maintenant le clic, puis le relâcher.
 - Il est aussi possible de déplacer la pièce sélectionnée au clavier (CTRL + :arrow_left: ou :arrow_down: ou :arrow_up: ou :arrow_right: ).
@@ -99,3 +101,11 @@ Cette option permet de modifier la hauteur des languettes.
   - combiner avec ALT pour une rotation à 15°
   - ou CTRL pour une rotation à 5°
   - ou CTRL + MAJ pour une rotation à 1°
+
+## Manipuler une pièce à partir d'une arête
+![deplieur-doc-editHoverArete](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/0e9e07b3-a1b4-43c9-b961-cd912d3c1594)
+- En plaçant le curseur de la souris sur une arête, celle-ci est mise en évidence (jaune).
+- Si l'arête est extérieure, une ligne (verte) est tracée jusqu'à son arête liée.
+- Un clic sur une arête extérieure va tenter de joindre les pièces correspondantes.
+- Cependant il ne se passera rien si les deux arêtes font déjà partie de la même pièce, il faudra avant les scinder.
+- Un clic sur une arête intérieure va scinder la pièce à partir de cette arête.
