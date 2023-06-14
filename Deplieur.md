@@ -15,22 +15,22 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 # Menu Fichier
 ![deplieur-doc-menuFichier1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/99642dec-270c-45fb-b039-d2e4e8c2a9bd)
 
-## Fichier :arrow_right: Nouveau
+## Fichier / Nouveau
 - Permet de créer un gabarit à partir d'un fichier 3d.
 - Le format de fichier accepté est **.obj**.
 - Les dimensions utilisées sont : 1 unité du fichier OBJ = 1 mm.
 - Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera déplié séparément.
 
-## Fichier :arrow_right: Sauver
+## Fichier / Sauver
 - Une fois un gabarit créé, il est possible de le sauvegarder (menu **Fichier**, option **Sauver**).
 - Le format de fichier à utiliser est **.dat**.
 
-## Fichier :arrow_right: Ouvrir
+## Fichier / Ouvrir
 - Un fichier .dat peut être ouvert (menu **Fichier**, option **Ouvrir**)
 - Le gabarit est alors chargé, prêt à être édité.
 - :warning: les paramètres ne sont pas tous sauvegardés (pour le moment) donc il faudra les sélectionner à nouveau selon ce que l'on veut obtenir.
 
-## Fichier :arrow_right: Exporter
+## Fichier / Exporter
 - Le gabarit peut être exporté dans un fichier .svg (menu **Fichier**, option **Exporter**).
 - Cet export est prévu pour stocker les données d'usinage du gabarit qu'une machine de découpe pourra exploiter.
 - Pour chaque pièce il comporte un chemin par type d'action, chacun d'eux ayant sa propre couleur : 
@@ -41,7 +41,7 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
   - bleu pour les numéros de pièce
 - Lors d'un import dans le logiciel Design Space des machines Cricut, il faudra se servir de la couleur (visible en découpe de base) pour savoir comment paramétrer chaque chemin, et il faudra penser à grouper les chemins par page. Il est malheureusement impossible à l'heure actuelle d'injecter ces informations de telle façon qu'un design Cricut soit pré-paramétré.
 
-## Fichier :arrow_right: Quitter
+## Fichier / Quitter
 - L'option **Quitter** du menu **Fichier** ferme le Deplieur.
 
 # Affichage
@@ -55,22 +55,21 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 ![deplieur-doc-menuGabarit1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/ca412031-5644-4595-8b24-48648651d19d)
 - Le menu Gabarit permet de paramétrer le gabarit : changer son format de page, sa numérotation et le format des languettes.
 
-## Gabarit :arrow_right: Format de page
+## Gabarit / Format de page
 ![deplieur-doc-menuGabaritFormatPage1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/3f0155ba-ed86-4d6c-bc56-ec49e0054d9c)
 - Permet de modifier le découpage logique du gabarit.
 - :warning: C'est uniquement un guide, cependant il influe sur l'export qui suit son découpage, et regroupera dans le même chemin les pièces placées sur une même page.
 
-## Gabarit : Optimiser numéros
+## Gabarit / Optimiser numéros
 Cette option recalcule la numérotation des arêtes qui a pu être perturbée par de nombreuses manipulations.
 
-## Gabarit : Mode Languettes
+## Gabarit / Mode Languettes
 ![deplieur-doc-menuGabaritFormatLanguettes1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/eeb51757-8d62-4677-bcd4-0ab64a70edef)
 - Les trois modes de languettes sont : 
   - Aucune (mode par défaut, utile pour le cartonnage, les matériaux épais)
   - 1 languette / paire d'arêtes (utile pour la papercraft, bascule la languette en cliquant sur le n° d'arête)
   - Toutes (utile pour le tissu)
 
- ## Gabarit : Hauteur Languettes
+ ## Gabarit / Hauteur Languettes
 ![deplieur-doc-menuGabaritHauteurLanguette1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/96c384f8-141f-4007-b59c-c62dfcfbba6b)
 Cette option permet de modifier la hauteur des languettes.
-
