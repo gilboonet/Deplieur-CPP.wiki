@@ -16,7 +16,7 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 ![deplieur-doc-menuFichier1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/99642dec-270c-45fb-b039-d2e4e8c2a9bd)
 
 ## Fichier :arrow_right: Nouveau
-- Pour créer un gabarit il faut ouvrir le menu **Fichier** et choisir l'option **Nouveau**
+- Permet de créer un gabarit à partir d'un fichier 3d.
 - Le format de fichier accepté est **.obj**.
 - Les dimensions utilisées sont : 1 unité du fichier OBJ = 1 mm.
 - Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera déplié séparément.
@@ -57,3 +57,20 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 
 ## Gabarit :arrow_right: Format de page
 ![deplieur-doc-menuGabaritFormatPage1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/3f0155ba-ed86-4d6c-bc56-ec49e0054d9c)
+- Permet de modifier le découpage logique du gabarit.
+- :warning: C'est uniquement un guide, cependant il influe sur l'export qui suit son découpage, et regroupera dans le même chemin les pièces placées sur une même page.
+
+## Gabarit : Optimiser numéros
+Cette option recalcule la numérotation des arêtes qui a pu être perturbée par de nombreuses manipulations.
+
+## Gabarit : Mode Languettes
+![deplieur-doc-menuGabaritFormatLanguettes1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/eeb51757-8d62-4677-bcd4-0ab64a70edef)
+- Les trois modes de languettes sont : 
+  - Aucune (mode par défaut, utile pour le cartonnage, les matériaux épais)
+  - 1 languette / paire d'arêtes (utile pour la papercraft, bascule la languette en cliquant sur le n° d'arête)
+  - Toutes (utile pour le tissu)
+
+ ## Gabarit : Hauteur Languettes
+![deplieur-doc-menuGabaritHauteurLanguette1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/96c384f8-141f-4007-b59c-c62dfcfbba6b)
+Cette option permet de modifier la hauteur des languettes.
+
