@@ -44,7 +44,8 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 # Affichage
 - Le menu Affichage permet de modifier l'affichage en changeant le niveau de zoom, commandes aussi disponible au clavier : 
   - Zoom Avant : CTRL + 
-  - Zoom Arrière : CTRL -
   - Zoom Normal : CTRL 0
+  - Zoom Arrière : CTRL -
+
 
 
