@@ -9,6 +9,7 @@ Détail de l'édition graphique :
 - répartition logique du gabarit en pages
 - déplacement/rotation des pièces
 - scission/collage de pièces entre elles par sélection d'une arête commune
+- basculement d'une languette en cliquant sur le n° d'arête lié.
 - zoom pour visionner l'ensemble du gabarit ou le détail d'une pièce
 
 Pour créer un gabarit il faut ouvrir le menu **Fichier** et choisir l'option **Nouveau**
