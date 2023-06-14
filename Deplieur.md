@@ -25,9 +25,17 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 - Le format de fichier à utiliser est **.dat**.
 
 # Fichier -> Ouvrir
-Un fichier .dat peut être ouvert (menu **Fichier**, option **Ouvrir**)
-Le gabarit est alors ouvert. Attention les paramètres ne sont pas tous sauvegardés (pour le moment) donc il faudra les sélectionner à nouveau selon ce que l'on veut obtenir.
+- Un fichier .dat peut être ouvert (menu **Fichier**, option **Ouvrir**)
+- Le gabarit est alors chargé, prêt à être édité.
+- Attention les paramètres ne sont pas tous sauvegardés (pour le moment) donc il faudra les sélectionner à nouveau selon ce que l'on veut obtenir.
 
 # Fichier -> Exporter
-Le gabarit peut être exporté dans un fichier .svg (menu **Fichier**, option **Exporter**)
-Cet export est prévu pour stocker les données d'usinage du gabarit qu'une machine de découpe pourra exploiter
+- Le gabarit peut être exporté dans un fichier .svg (menu **Fichier**, option **Exporter**).
+- Cet export est prévu pour stocker les données d'usinage du gabarit qu'une machine de découpe pourra exploiter.
+- Pour chaque pièce il comporte un chemin par type d'action, chacun d'eux ayant sa propre couleur : 
+  - rouge pour le chemin de découpe
+  - vert pour le chemin de pli vallée
+  - marron pour le chemin de pli montagne
+  - noir pour les numéros d'arête
+  - bleu pour les numéros de pièce
+- Lors d'un import dans le logiciel Design Space des machines Cricut, il faudra se servir de la couleur pour savoir comment paramétrer chaque chemin, et il faudra penser à grouper les chemins par page. Il est malheureusement impossible à l'heure actuelle d'injecter ces informations de telle façon qu'un design Cricut soit pré-paramétré.
