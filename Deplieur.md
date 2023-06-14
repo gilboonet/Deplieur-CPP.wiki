@@ -28,4 +28,6 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 Un fichier .dat peut être ouvert (menu **Fichier**, option **Ouvrir**)
 Le gabarit est alors ouvert. Attention les paramètres ne sont pas tous sauvegardés (pour le moment) donc il faudra les sélectionner à nouveau selon ce que l'on veut obtenir.
 
-
+# Fichier -> Exporter
+Le gabarit peut être exporté dans un fichier .svg (menu **Fichier**, option **Exporter**)
+Cet export est prévu pour stocker les données d'usinage du gabarit qu'une machine de découpe pourra exploiter
