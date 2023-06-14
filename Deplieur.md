@@ -1,9 +1,9 @@
 Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 3d.
 
 Ses fonctions sont : 
-- le dépliage automatique d'un modèle
-- l'édition graphique du dépliage
-- l'export du gabarit de dépliage au format SVG (chemins adaptés aux machines de découpe).
+- le **dépliage automatique** d'un modèle
+- l'**édition graphique** du dépliage
+- l'**export au format SVG** du gabarit de dépliage (chemins adaptés aux machines de découpe).
 
 Détail de l'édition graphique : 
 - répartition logique du gabarit en pages
@@ -12,9 +12,15 @@ Détail de l'édition graphique :
 - basculement d'une languette en cliquant sur le n° d'arête lié.
 - zoom pour visionner l'ensemble du gabarit ou le détail d'une pièce
 
+
+
 Pour créer un gabarit il faut ouvrir le menu **Fichier** et choisir l'option **Nouveau**
 Le format de fichier accepté est OBJ.
 Les dimensions utilisées sont : 1 unité du fichier OBJ = 1 mm.
 Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera déplié séparément.
+
+Une fois un gabarit créé, il est possible de le sauvegarder (menu **Fichier**, option **Sauver**), le format de fichier à utiliser est **.dat**.
+
+Un fichier .dat peut être ouvert (menu Fichier, option 
 
 
