@@ -109,3 +109,13 @@ Cette option permet de modifier la hauteur des languettes.
 - Un clic sur une arête extérieure va tenter de joindre les pièces correspondantes.
 - Cependant il ne se passera rien si les deux arêtes font déjà partie de la même pièce, il faudra avant les scinder.
 - Un clic sur une arête intérieure va scinder la pièce à partir de cette arête.
+
+# Wings 3d pour préparer le modèle 3d à son dépliage
+- J'utilise Wings3d qui est un logiciel de modélisation 3d simple d'utilisation.
+- Il est utile d'abord pour mettre le modèle 3d à l'échelle dont j'ai besoin, puis pour répartir le modèle en pièces par coloriage de facettes.
+
+## Détermination de l'échelle du modèle 3d
+
+## Changement d'échelle du modèle 3d
+
+## Répartition du modèle en pièces
