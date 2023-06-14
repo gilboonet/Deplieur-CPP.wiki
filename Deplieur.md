@@ -21,9 +21,11 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 - Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera déplié séparément.
 
 # Fichier -> Sauver
-Une fois un gabarit créé, il est possible de le sauvegarder (menu **Fichier**, option **Sauver**), le format de fichier à utiliser est **.dat**.
+- Une fois un gabarit créé, il est possible de le sauvegarder (menu **Fichier**, option **Sauver**).
+- Le format de fichier à utiliser est **.dat**.
 
 # Fichier -> Ouvrir
-Un fichier .dat peut être ouvert (menu Fichier, option 
+Un fichier .dat peut être ouvert (menu **Fichier**, option **Ouvrir**)
+Le gabarit est alors ouvert. Attention les paramètres ne sont pas tous sauvegardés (pour le moment) donc il faudra les sélectionner à nouveau selon ce que l'on veut obtenir.
 
 
