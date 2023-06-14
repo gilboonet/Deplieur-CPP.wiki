@@ -1,26 +1,29 @@
 Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 3d.
 
-Ses fonctions sont : 
+# Fonctions
 - le **dépliage automatique** d'un modèle
 - l'**édition graphique** du dépliage
 - l'**export au format SVG** du gabarit de dépliage (chemins adaptés aux machines de découpe).
 
-Détail de l'édition graphique : 
+# Détail de l'édition graphique
 - répartition logique du gabarit en pages
 - déplacement/rotation des pièces
 - scission/collage de pièces entre elles par sélection d'une arête commune
 - basculement d'une languette en cliquant sur le n° d'arête lié.
 - zoom pour visionner l'ensemble du gabarit ou le détail d'une pièce
 
+![deplieur-doc-menuFichier1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/99642dec-270c-45fb-b039-d2e4e8c2a9bd)
 
+# Fichier -> Nouveau
+- Pour créer un gabarit il faut ouvrir le menu **Fichier** et choisir l'option **Nouveau**
+- Le format de fichier accepté est **.obj**.
+- Les dimensions utilisées sont : 1 unité du fichier OBJ = 1 mm.
+- Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera déplié séparément.
 
-Pour créer un gabarit il faut ouvrir le menu **Fichier** et choisir l'option **Nouveau**
-Le format de fichier accepté est OBJ.
-Les dimensions utilisées sont : 1 unité du fichier OBJ = 1 mm.
-Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera déplié séparément.
-
+# Fichier -> Sauver
 Une fois un gabarit créé, il est possible de le sauvegarder (menu **Fichier**, option **Sauver**), le format de fichier à utiliser est **.dat**.
 
+# Fichier -> Ouvrir
 Un fichier .dat peut être ouvert (menu Fichier, option 
 
 
