@@ -6,11 +6,11 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 - l'**export au format SVG** du gabarit de dépliage (chemins adaptés aux machines de découpe).
 
 # Détail de l'édition graphique
-- répartition logique du gabarit en pages
-- déplacement/rotation des pièces
-- scission/collage de pièces entre elles par sélection d'une arête commune
-- basculement d'une languette en cliquant sur le n° d'arête lié.
-- zoom pour visionner l'ensemble du gabarit ou le détail d'une pièce
+- répartition logique du gabarit en **pages**
+- **déplacement**/**rotation** des pièces
+- **scission**/**collage** de pièces entre elles par sélection d'une arête commune
+- **basculement** d'une **languette** en cliquant sur le n° d'arête lié.
+- **zoom** pour visionner l'ensemble du gabarit ou le détail d'une pièce
 
 ![deplieur-doc-menuFichier1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/99642dec-270c-45fb-b039-d2e4e8c2a9bd)
 
@@ -38,4 +38,13 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
   - marron pour le chemin de pli montagne
   - noir pour les numéros d'arête
   - bleu pour les numéros de pièce
-- Lors d'un import dans le logiciel Design Space des machines Cricut, il faudra se servir de la couleur pour savoir comment paramétrer chaque chemin, et il faudra penser à grouper les chemins par page. Il est malheureusement impossible à l'heure actuelle d'injecter ces informations de telle façon qu'un design Cricut soit pré-paramétré.
+- Lors d'un import dans le logiciel Design Space des machines Cricut, il faudra se servir de la couleur (visible en découpe de base) pour savoir comment paramétrer chaque chemin, et il faudra penser à grouper les chemins par page. Il est malheureusement impossible à l'heure actuelle d'injecter ces informations de telle façon qu'un design Cricut soit pré-paramétré.
+
+![deplieur-doc-menuAffichage1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/27d1521f-5f16-4b6c-8a65-6dc9bcb97a35)
+# Affichage
+- Le menu Affichage permet de modifier l'affichage en changeant le niveau de zoom, commandes aussi disponible au clavier : 
+  - Zoom Avant : CTRL + 
+  - Zoom Arrière : CTRL -
+  - Zoom Normal : CTRL 0
+
+
