@@ -73,3 +73,29 @@ Cette option recalcule la numérotation des arêtes qui a pu être perturbée pa
  ## Gabarit / Hauteur Languettes
 ![deplieur-doc-menuGabaritHauteurLanguette1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/96c384f8-141f-4007-b59c-c62dfcfbba6b)
 Cette option permet de modifier la hauteur des languettes.
+
+# Pièce
+![deplieur-doc-menuPiece1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/50675b4a-3f1a-4bfa-9cf4-15ef9d020cb9)
+- Le menu Pièce permet de déplacer et tourner la pièce courante, chacune de ses options possède un raccourci clavier : 
+  - Monter : CTRL + :arrow_up: 
+  - Droite : CTRL + :arrow_right:
+  - Gauche : CTRL + :arrow_left: 
+  - Bas    : CTRL + :arrow_down: 
+  - Tourner 15° Droite : ALT + Page :arrow_down:
+  - Tourner  5° Droite : CTRL + Page :arrow_down:
+  - Tourner  1° Droite : CTRL + MAJ + Page :arrow_down:
+  - Tourner  1° Gauche : CTRL + MAJ + Page :arrow_up:
+  - Tourner  5° Gauche : CTRL + Page :arrow_up:
+  - Tourner  1° Gauche : ALT + Page :arrow_up:
+
+# Edition Graphique
+![deplieur-doc-editSelectionDeplacer](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/66445cc0-6d92-4046-8bae-eca730d55acd)
+- L'édition graphique se fait à la souris.
+- Pour déplacer ou tourner une pièce il faut d'abord la sélectionner en cliquant sur son n° (qui est au centre de la pièce et en bleu).
+- Pour déplacer la pièce sélectionnée, il suffit de faire glisser la souris en maintenant le clic, puis le relâcher.
+- Il est aussi possible de déplacer la pièce sélectionnée au clavier (CTRL + :arrow_left: ou :arrow_down: ou :arrow_up: ou :arrow_right: ).
+- Pour tourner la pièce sélectionnée il faut utiliser le raccourci clavier correspondant : 
+  - Page :arrow_up: pour tourner vers la gauche ou Page :arrow_down: pour tourner vers la droite
+  - combiner avec ALT pour une rotation à 15°
+  - ou CTRL pour une rotation à 5°
+  - ou CTRL + MAJ pour une rotation à 1°
