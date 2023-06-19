@@ -93,7 +93,7 @@ Cette option permet de modifier la hauteur des languettes.
   - Tourner  1° Gauche : CTRL + MAJ + Page :arrow_up:
   - Tourner  5° Gauche : CTRL + Page :arrow_up:
   - Tourner  1° Gauche : ALT + Page :arrow_up:
-
+- :warning: les raccourcis CTRL + Page :arrow_down:  :arrow_up: et CTRL + MAJ + Page :arrow_down: :arrow_up: ne fonctionnent pas sur navigateur.
 # Edition Graphique
 - L'édition graphique se fait à la souris et/ou au clavier
 
