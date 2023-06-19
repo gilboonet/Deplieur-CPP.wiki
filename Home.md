@@ -1,6 +1,8 @@
 Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 3d.
 
-Il est disponible en version à installer pour Linux ou Windows (voir [releases](https://github.com/gilboonet/Deplieur-CPP/releases)) mais aussi directement sur navigateur avec la [Version Web Assembly](https://gilboonet.github.io/deplieur/UI1.html)
+- Il est disponible en version à installer pour Linux ou Windows (voir [releases](https://github.com/gilboonet/Deplieur-CPP/releases))
+- et aussi directement sur navigateur avec la [Version Web Assembly](https://gilboonet.github.io/deplieur/UI1.html)
+- quelques exemples de volumes sont disponibles [ici](https://github.com/gilboonet/Deplieur-CPP/tree/main/volumes).
 
 :warning: Attention, la version navigateur ne permet pas encore d'enregistrer/charger un gabarit, on ne peut que faire nouveau et exporter en svg.
 
