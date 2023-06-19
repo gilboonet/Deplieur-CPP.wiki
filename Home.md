@@ -1,5 +1,7 @@
 Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 3d.
 
+Il est disponible en version à installer pour Linux ou Windows (voir [releases](https://github.com/gilboonet/Deplieur-CPP/releases)) mais aussi directement sur navigateur avec la [Version Web Assembly](https://gilboonet.github.io/deplieur/UI1.html)
+
 # Fonctions
 - le **dépliage automatique** d'un modèle
 - l'**édition graphique** du dépliage
