@@ -4,8 +4,6 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 - et aussi directement sur navigateur avec la [Version Web Assembly](https://gilboonet.github.io/deplieur/UI1.html)
 - quelques exemples de volumes sont disponibles [ici](https://github.com/gilboonet/Deplieur-CPP/tree/main/volumes).
 
-:warning: Attention, la version navigateur ne permet pas encore d'enregistrer/charger un gabarit, on ne peut que faire nouveau et exporter en svg.
-
 # Fonctions
 - le **dépliage automatique** d'un modèle
 - l'**édition graphique** du dépliage
@@ -92,7 +90,10 @@ Cette option permet de modifier la hauteur des languettes.
   - Tourner  1° Droite : CTRL + MAJ + '*'
   - Tourner  1° Gauche : CTRL + MAJ + '/'
   - Tourner  5° Gauche : CTRL + '/'
-  - Tourner  1° Gauche : ALT + '/' 
+  - Tourner  1° Gauche : ALT + '/'
+
+# Aide
+- Le Wiki du Deplieur (ce document) est ouvert dans le navigateur par défaut en cliquant sur "Wiki".
 
 # Edition Graphique
 - L'édition graphique se fait à la souris et/ou au clavier
