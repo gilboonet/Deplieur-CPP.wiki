@@ -51,9 +51,9 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 # Affichage
 ![deplieur-doc-menuAffichage1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/27d1521f-5f16-4b6c-8a65-6dc9bcb97a35)
 - Le menu **Affichage** permet de modifier l'affichage en changeant le niveau de zoom, commandes aussi disponible au clavier : 
-  - Zoom Avant : CTRL + 
-  - Zoom Normal : CTRL 0
-  - Zoom Arrière : CTRL -
+  - Zoom Avant : + 
+  - Zoom Normal : 0
+  - Zoom Arrière : -
 
 # Gabarit
 ![deplieur-doc-menuGabarit1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/ca412031-5644-4595-8b24-48648651d19d)
@@ -85,11 +85,13 @@ Cette option permet de modifier la hauteur des languettes.
   - Droite : CTRL + :arrow_right:
   - Gauche : CTRL + :arrow_left: 
   - Bas    : CTRL + :arrow_down: 
+
+  - Tourner  5° Droite : '*'
   - Tourner 15° Droite : ALT + '*'
-  - Tourner  5° Droite : CTRL + '*'
-  - Tourner  1° Droite : CTRL + MAJ + '*'
-  - Tourner  1° Gauche : CTRL + MAJ + '/'
-  - Tourner  5° Gauche : CTRL + '/'
+  - Tourner  1° Droite : CTRL + '*'
+
+  - Tourner  5° Gauche : '/'
+  - Tourner  1° Gauche : CTRL + '/'
   - Tourner  1° Gauche : ALT + '/'
 
 # Aide
@@ -104,10 +106,10 @@ Cette option permet de modifier la hauteur des languettes.
 - Pour déplacer la pièce sélectionnée, il suffit de faire glisser la souris en maintenant le clic, puis le relâcher.
 - Il est aussi possible de déplacer la pièce sélectionnée au clavier (CTRL + :arrow_left: ou :arrow_down: ou :arrow_up: ou :arrow_right: ).
 - Pour tourner la pièce sélectionnée il faut utiliser le raccourci clavier correspondant : 
-  - Page :arrow_up: pour tourner vers la gauche ou Page :arrow_down: pour tourner vers la droite
+  - / pour tourner vers la gauche ou * pour tourner vers la droite
+  - par défaut la rotation est de 5°
   - combiner avec ALT pour une rotation à 15°
-  - ou CTRL pour une rotation à 5°
-  - ou CTRL + MAJ pour une rotation à 1°
+  - combiner avec CTRL pour une rotation à 1°
 
 ## Manipuler une pièce à partir d'une arête
 ![deplieur-doc-editHoverArete](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/0e9e07b3-a1b4-43c9-b961-cd912d3c1594)
