@@ -103,6 +103,7 @@ Cette option permet de modifier la hauteur des languettes.
 ## Déplacer ou Tourner une pièce
 ![deplieur-doc-editSelectionDeplacer](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/66445cc0-6d92-4046-8bae-eca730d55acd)
 - Pour déplacer ou tourner une pièce il faut d'abord la sélectionner en cliquant sur son n° (qui est au centre de la pièce et en bleu).
+- Pour être certain de ne sélectionner qu'une pièce il faut relâcher le bouton de la souris puis appuyer à nouveau.
 - Pour déplacer la pièce sélectionnée, il suffit de faire glisser la souris en maintenant le clic, puis le relâcher.
 - Il est aussi possible de déplacer la pièce sélectionnée au clavier (CTRL + :arrow_left: ou :arrow_down: ou :arrow_up: ou :arrow_right: ).
 - Pour tourner la pièce sélectionnée il faut utiliser le raccourci clavier correspondant : 
@@ -110,6 +111,12 @@ Cette option permet de modifier la hauteur des languettes.
   - par défaut la rotation est de 5°
   - combiner avec ALT pour une rotation à 15°
   - combiner avec CTRL pour une rotation à 1°
+
+## Déplacer deux pièces
+- Il est possible de sélectionner 2 pièces qui seront déplacées ensemble. Il faut d'abord sélectionner la première pièce, puis cliquer sur la deuxième et déplacer la souris en maintenant le bouton appuyé.
+
+## Déplacer plus de deux pièces
+- il est possible de sélectionner plusieurs pièces en sélectionnant les pièces une par une tout en gardant la touche CTRL appuyée, puis déplacer la souris en maintenant le bouton appuyé.
 
 ## Manipuler une pièce à partir d'une arête
 ![deplieur-doc-editHoverArete](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/0e9e07b3-a1b4-43c9-b961-cd912d3c1594)
