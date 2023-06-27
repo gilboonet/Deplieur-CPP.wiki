@@ -96,6 +96,7 @@ Cette option permet de modifier la hauteur des languettes.
 
 # Aide
 - Le Wiki du Deplieur (ce document) est ouvert dans le navigateur par défaut en cliquant sur "Wiki".
+- "Videos" ouvre une liste de lecture YouTube dans laquelle je mets les vidéos sur du Deplieur.
 
 # Edition Graphique
 - L'édition graphique se fait à la souris et/ou au clavier
