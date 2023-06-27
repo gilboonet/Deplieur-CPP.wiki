@@ -23,7 +23,7 @@ Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 
 - Permet de créer un gabarit à partir d'un fichier 3d.
 - Le format de fichier accepté est **.obj**.
 - Les dimensions utilisées sont : 1 unité du fichier OBJ = 1 mm.
-- Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera déplié séparément.
+- Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera dépliée séparément.
 
 ## Fichier / Sauver
 - Une fois un gabarit créé, il est possible de le sauvegarder (menu **Fichier**, option **Sauver**).
