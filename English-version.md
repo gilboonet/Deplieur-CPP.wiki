@@ -5,11 +5,11 @@ Unfolder is a graphical edition tool for 3d files unfolding pattern.
 - some exemples volumes are available [here](https://github.com/gilboonet/Deplieur-CPP/tree/main/volumes).
 
 # Functions
-- le **dépliage automatique** d'un modèle
-- l'**édition graphique** du dépliage
-- l'**export au format SVG** du gabarit de dépliage (chemins adaptés aux machines de découpe).
+- **Automatic** model **unfolding**
+- **graphical edition** of an unfolding
+- **export to SVG format ** of an unfolding pattern (cutting machines fitted paths).
 
-# Détail de l'édition graphique
+# Graphical edition details
 - répartition logique du gabarit en **pages**
 - **déplacement**/**rotation** des pièces
 - **scission**/**collage** de pièces entre elles par sélection d'une arête commune
