@@ -22,33 +22,34 @@ Unfolder is a graphical edition tool for 3d files unfolding pattern.
 ## File / New
 - To create a pattern from a selected 3d file.
 - Accepted file format is **.obj**.
-- Used dimension : 1 OBJ File unit = 1 mm.
-- Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera dépliée séparément.
+- Sizing convention : 1 OBJ File unit = 1 mm.
+- File will be unfolded all at once unless it has material data
+- Each zone having contiguous faces of same material will be unfolded separately.
 
-## Fichier / Sauver
-- Une fois un gabarit créé, il est possible de le sauvegarder (menu **Fichier**, option **Sauver**).
-- Le format de fichier à utiliser est **.dat**.
+## File / Save
+- Once a pattern created, it can be saved (**File** menu, **Save** option).
+- File format to use is **.dat**.
 
-## Fichier / Ouvrir
-- Un fichier .dat peut être ouvert (menu **Fichier**, option **Ouvrir**)
-- Le gabarit est alors chargé, prêt à être édité.
-- :warning: les paramètres ne sont pas tous sauvegardés (pour le moment) donc il faudra les sélectionner à nouveau selon ce que l'on veut obtenir.
+## File / Open
+- A **.dat** file can be opened (**File** menu, **Open** option)
+- The pattern is loaded, ready for edition.
+- :warning: all parameters are not (currently) saved, so they need to be selected again, depending on what is needed.
 
-## Fichier / Exporter
-- Le gabarit peut être exporté dans un fichier .svg (menu **Fichier**, option **Exporter**).
-- Cet export est prévu pour stocker les données d'usinage du gabarit qu'une machine de découpe pourra exploiter.
-- Pour chaque pièce il comporte un chemin par type d'action, chacun d'eux ayant sa propre couleur : 
-  - rouge pour le chemin de découpe
-  - vert pour le chemin de pli vallée
-  - marron pour le chemin de pli montagne
-  - noir pour les numéros d'arête
-  - bleu pour les numéros de pièce
-- Lors d'un import dans le logiciel Design Space des machines Cricut, il faudra se servir de la couleur (visible en découpe de base) pour savoir comment paramétrer chaque chemin, et il faudra penser à grouper les chemins par page. Il est malheureusement impossible à l'heure actuelle d'injecter ces informations de telle façon qu'un design Cricut soit pré-paramétré.
+## File / Export
+- Current pattern can be exported to a **.svg** file (**file** menu, **Export** option).
+- this export file holds vector paths that can be used by cutting machines.
+- each piece has one path by action type, each of them having its own color : 
+  - red for the cutting path
+  - green for the valley fold path
+  - brown for the mountain fold path
+  - black for edges numbers paths
+  - blue for piece numbers paths
+- When importing into Cricut machines Design Space software, colors (shown when action = basic cut) to know how each path must be parametrized, and each page paths need to be attached. It is not possible for the moment to directly inject those data so that a Cricut design would be pre-parametrized.
 
-## Fichier / Quitter
-- L'option **Quitter** du menu **Fichier** ferme le Deplieur.
+## File / Quit
+- **File** menu **Quit** option closes the Unfolder.
 
-# Affichage
+# Display
 ![deplieur-doc-menuAffichage1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/27d1521f-5f16-4b6c-8a65-6dc9bcb97a35)
 - Le menu **Affichage** permet de modifier l'affichage en changeant le niveau de zoom, commandes aussi disponible au clavier : 
   - Zoom Avant : + 
