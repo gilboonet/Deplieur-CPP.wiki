@@ -6,23 +6,23 @@ Unfolder is a graphical edition tool for 3d files unfolding pattern.
 
 # Functions
 - **Automatic** model **unfolding**
-- **graphical edition** of an unfolding
-- **export to SVG format ** of an unfolding pattern (cutting machines fitted paths).
+- **graphical edition** of an unfolding pattern
+- **SVG Format export** of an unfolding pattern (cutting machines fitted paths).
 
 # Graphical edition details
-- répartition logique du gabarit en **pages**
-- **déplacement**/**rotation** des pièces
-- **scission**/**collage** de pièces entre elles par sélection d'une arête commune
-- **basculement** d'une **languette** en cliquant sur le n° d'arête lié.
-- **zoom** pour visionner l'ensemble du gabarit ou le détail d'une pièce
+- logical division into **pages**
+- **moving**/**rotating** pieces
+- **split**/**stick** pieces by selecting common edge.
+- **flap** **flipping** by clicking on edge number.
+- **zoom** to view overall pattern or only detail of a piece
 
-# Menu Fichier
+# File Menu
 ![deplieur-doc-menuFichier1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/99642dec-270c-45fb-b039-d2e4e8c2a9bd)
 
-## Fichier / Nouveau
-- Permet de créer un gabarit à partir d'un fichier 3d.
-- Le format de fichier accepté est **.obj**.
-- Les dimensions utilisées sont : 1 unité du fichier OBJ = 1 mm.
+## File / New
+- To create a pattern from a selected 3d file.
+- Accepted file format is **.obj**.
+- Used dimension : 1 OBJ File unit = 1 mm.
 - Le fichier sera déplié d'une seule traite s'il ne comporte pas d'informations de matériaux, sinon chaque zone comprenant des facettes contiguës d'un même matériau sera dépliée séparément.
 
 ## Fichier / Sauver
