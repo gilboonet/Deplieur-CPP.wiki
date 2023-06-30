@@ -1,10 +1,10 @@
-Deplieur est un outil d'édition graphique de gabarit de dépliage d'un fichier 3d.
+Unfolder is a graphical edition tool for 3d files unfolding pattern.
 
-- Il est disponible en version à installer pour Linux ou Windows (voir [releases](https://github.com/gilboonet/Deplieur-CPP/releases))
-- et aussi directement sur navigateur avec la [Version Web Assembly](https://gilboonet.github.io/deplieur/UI1.html)
-- quelques exemples de volumes sont disponibles [ici](https://github.com/gilboonet/Deplieur-CPP/tree/main/volumes).
+- It is available as installable version for Linux or Windows (see [releases](https://github.com/gilboonet/Deplieur-CPP/releases))
+- and also directly on web browser with [Web Assembly version](https://gilboonet.github.io/deplieur/UI1.html)
+- some exemples volumes are available [here](https://github.com/gilboonet/Deplieur-CPP/tree/main/volumes).
 
-# Fonctions
+# Functions
 - le **dépliage automatique** d'un modèle
 - l'**édition graphique** du dépliage
 - l'**export au format SVG** du gabarit de dépliage (chemins adaptés aux machines de découpe).
