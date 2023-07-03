@@ -58,49 +58,49 @@ Unfolder is a graphical edition tool for 3d files unfolding pattern.
 
 # Pattern
 ![deplieur-doc-menuGabarit1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/ca412031-5644-4595-8b24-48648651d19d)
-- Le menu Gabarit permet de paramétrer le gabarit : changer son format de page, sa numérotation et le format des languettes.
+- Pattern menu gives options to change the pattern's parameters : page format, numbering, flaps format.
 
-## Gabarit / Format de page
+## Pattern / Page format
 ![deplieur-doc-menuGabaritFormatPage1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/3f0155ba-ed86-4d6c-bc56-ec49e0054d9c)
-- Permet de modifier le découpage logique du gabarit.
-- :warning: C'est uniquement un guide, cependant il influe sur l'export qui suit son découpage, et regroupera dans le même chemin les pièces placées sur une même page.
+- Change pagination (logical cutout) of the pattern.
+- :warning: it's only a visual guide, however it dictates the page where each pieces is. The export will use page layout and create only one set of paths for all its pieces.
 
-## Gabarit / Optimiser numéros
-Cette option recalcule la numérotation des arêtes qui a pu être perturbée par de nombreuses manipulations.
+## Pattern / Numbering optimization
+This option refresh edges numbering that numerous operations could have disturbed.
 
-## Gabarit / Mode Languettes
+## Pattern / Flaps modes
 ![deplieur-doc-menuGabaritFormatLanguettes1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/eeb51757-8d62-4677-bcd4-0ab64a70edef)
-- Les trois modes de languettes sont : 
-  - Aucune (mode par défaut, utile pour le cartonnage, les matériaux épais)
-  - 1 languette / paire d'arêtes (utile pour la papercraft, bascule la languette en cliquant sur le n° d'arête)
-  - Toutes (utile pour le tissu)
+- The three flaps modes are : 
+  - none (default mode, useful for cardboarding, thick materials)
+  - 1 flap / edges pair (useful for papercraft, click on the edge number flips the corresponding flap)
+  - All (useful for fabric)
 
- ## Gabarit / Hauteur Languettes
+ ## Pattern / flaps height
 ![deplieur-doc-menuGabaritHauteurLanguette1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/96c384f8-141f-4007-b59c-c62dfcfbba6b)
-Cette option permet de modifier la hauteur des languettes.
+This option modifies flaps height.
 
-# Pièce
+# Piece
 ![deplieur-doc-menuPiece1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/50675b4a-3f1a-4bfa-9cf4-15ef9d020cb9)
-- Le menu Pièce permet de déplacer et tourner la pièce courante, chacune de ses options possède un raccourci clavier : 
-  - Monter : CTRL + :arrow_up: 
-  - Droite : CTRL + :arrow_right:
-  - Gauche : CTRL + :arrow_left: 
-  - Bas    : CTRL + :arrow_down: 
+- **Piece** menu gives option to move/turn the current piece, also with corresponding keyboard shortcuts : 
+  - Up    : CTRL + :arrow_up: 
+  - Right : CTRL + :arrow_right:
+  - Left  : CTRL + :arrow_left: 
+  - Down  : CTRL + :arrow_down: 
 
-  - Tourner  5° Droite : '*'
-  - Tourner 15° Droite : ALT + '*'
-  - Tourner  1° Droite : CTRL + '*'
+  - Turn  5° Right : '*'
+  - Turn 15° Right : ALT + '*'
+  - Turn  1° Right : CTRL + '*'
 
-  - Tourner  5° Gauche : '/'
-  - Tourner  1° Gauche : CTRL + '/'
-  - Tourner  1° Gauche : ALT + '/'
+  - Turn  5° Left : '/'
+  - Turn  1° Left : CTRL + '/'
+  - Turn  1° Left : ALT + '/'
 
-# Aide
-- Le Wiki du Deplieur (ce document) est ouvert dans le navigateur par défaut en cliquant sur "Wiki".
-- "Videos" ouvre une liste de lecture YouTube dans laquelle je mets les vidéos sur du Deplieur.
+# Help
+- Click on "Wiki" to open Unfolder's  Wiki (this document) into your default internet browser.
+- "Videos" open a YouTube playlist with videos about Unfolding.
 
-# Edition Graphique
-- L'édition graphique se fait à la souris et/ou au clavier
+# Graphical editing
+- Graphical editing is done with mouse or/and keyboard.
 
 ## Déplacer ou Tourner une pièce
 ![deplieur-doc-editSelectionDeplacer](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/66445cc0-6d92-4046-8bae-eca730d55acd)
