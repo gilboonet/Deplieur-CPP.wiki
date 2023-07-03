@@ -1,2 +1,2 @@
-French Wiki : 
-English Wiki : 
+- French Wiki : https://github.com/gilboonet/Deplieur-CPP/wiki/Fran%C3%A7ais
+- English Wiki : 
