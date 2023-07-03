@@ -51,12 +51,12 @@ Unfolder is a graphical edition tool for 3d files unfolding pattern.
 
 # Display
 ![deplieur-doc-menuAffichage1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/27d1521f-5f16-4b6c-8a65-6dc9bcb97a35)
-- Le menu **Affichage** permet de modifier l'affichage en changeant le niveau de zoom, commandes aussi disponible au clavier : 
-  - Zoom Avant : + 
-  - Zoom Normal : 0
-  - Zoom Arrière : -
+- **Display** menu gives options to alter display, by changing zoom level, options that are also available as keyboard shortcuts : 
+  - Zoom In  : + 
+  - Zoom 1:1 : 0
+  - Zoom Out : -
 
-# Gabarit
+# Pattern
 ![deplieur-doc-menuGabarit1](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/ca412031-5644-4595-8b24-48648651d19d)
 - Le menu Gabarit permet de paramétrer le gabarit : changer son format de page, sa numérotation et le format des languettes.
 
