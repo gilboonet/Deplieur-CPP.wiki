@@ -113,13 +113,13 @@ This option modifies flaps height.
   - combine with **ALT** for a broader 15° rotation angle
   - combine with **CTRL** for a smaller 1° rotation angle
 
-## Manipuler une pièce à partir d'une arête
+## Handle a piece from one of its edges
 ![deplieur-doc-editHoverArete](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/0e9e07b3-a1b4-43c9-b961-cd912d3c1594)
-- En plaçant le curseur de la souris sur une arête, celle-ci est mise en évidence (jaune).
-- Si l'arête est extérieure, une ligne (verte) est tracée jusqu'à son arête liée.
-- Un clic sur une arête extérieure va tenter de joindre les pièces correspondantes.
-- Cependant il ne se passera rien si les deux arêtes font déjà partie de la même pièce, il faudra avant les scinder.
-- Un clic sur une arête intérieure va scinder la pièce à partir de cette arête.
+- When hovering the mouse on an edge, it is highlighted (yellow).
+- If the edge is an outside edge, a (green) line is drawn reaching its corresponding edge.
+- a click on an outside edge will try to join the two corresponding pieces.
+- However nothing will happen if the two edges already share the same piece, they need to be split before.
+- A clic on an inner edge will split the piece in two from this edge.
 
 # Wings 3d pour préparer le modèle 3d à son dépliage
 - J'utilise Wings3d qui est un logiciel de modélisation 3d simple d'utilisation.
