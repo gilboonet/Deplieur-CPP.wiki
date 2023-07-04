@@ -121,32 +121,31 @@ This option modifies flaps height.
 - However nothing will happen if the two edges already share the same piece, they need to be split before.
 - A clic on an inner edge will split the piece in two from this edge.
 
-# Wings 3d pour préparer le modèle 3d à son dépliage
-- J'utilise Wings3d qui est un logiciel de modélisation 3d simple d'utilisation.
-- Il est utile d'abord pour mettre le modèle 3d à l'échelle dont j'ai besoin, puis pour répartir le modèle en pièces par coloriage de facettes.
+# Wings 3d to prepare the 3d model unfolding
+- I use Wings 3d which is a 3d modeler simple to use (it only focuses on modeling)
+- It is useful first to scale the 3d model, then to split it to pieces by coloring faces.
 
-## Détermination des dimensions du modèle 3d
-- Créer une boite englobante (menu Tools/Boite englobante/Boite englobante, OK)
-- Passer en mode de sélection par corps
-- Sélectionner le volume
-- Mettre à l'échelle la boite englobante à la sélection (menu Tools/Boite englobante/menu éponyme)
-- Visualiser les dimensions (menu Tools, Boite englobante, Boite englobante)
+## Getting the 3d model dimensions
+- Create a bounding box (**Tools** menu / Bounding box/ Bounding box, OK)
+- Change to **Body** selection mode
+- Select the model
+- Scale BB to selection / All (**Tools** menu / Bounding Box/ eponymous menu)
+- View the dimensions (**Tools** menu / Bounding box / Bounding box) 
 
-## Changement d'échelle du modèle 3d
-- Sélectionner le volume
-- Accéder à la boite englobante et changer une valeur (par exemple Y = 200 pour hauteur 20 cm)
-- Répercuter le changement (menu Tools, Boite englobante, mettre à l'échelle... proportionnellement, choisir Y)
+## Changing 3d model scale
+- Select the model
+- View the Bounding Box and change values (for example Y = 200 cm for 20 cm height)
+- Pass on the changes (**Tools** menu / Bounding box / Save to scale BB proportionally, change Y)
 
+## Distribute model into pieces
+- A piece is a set of contiguous faces of same color
+- Change to **face** selection mode
+- Open **Palette** window (**Window** menu / Palette)
+- Select faces, click on a color
+- Continue until you have as many pieces as needed.
 
-## Répartition du modèle en pièces
-- Une pièce est un ensemble de facettes contiguës de la même couleur
-- Passer en mode de sélection par facette
-- Ouvrir la fenêtre Palette
-- Sélectionner des facettes, cliquer sur une couleur
-- Continuer jusqu'à avoir autant de pièces que nécessaire.
-
-- Malheureusement le format .obj ne prend pas en compte les couleurs de facette, mais uniquement leurs matériaux, il faut donc convertir ces couleurs en matériaux, ce qui se fait ainsi : 
-  - Passer en mode de sélection par corps
-  - Sélectionner le volume
-  - Faire clic droit, propriétés de sommet, couleurs en matériaux
-  - exporter au format .obj en cochant l'option pour avoir 1 groupe par matériau.
+- .obj file format doesn't handle faces colors but only faces materials, so the colors must be converted to materials which is done like that : 
+  - Change to **body** selection mode
+  - Select the model
+  - Right click / Vertex Attributes / Colors to Materials
+  - Export to .obj (**File** menu / Export / Obj), select **One group per material** (first option).
