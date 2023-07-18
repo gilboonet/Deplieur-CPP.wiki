@@ -113,6 +113,10 @@ This option modifies flaps height.
   - combine with **ALT** for a broader 15° rotation angle
   - combine with **CTRL** for a smaller 1° rotation angle
 
+## Move multiple pieces
+- When there is already a selection, you just need to drag-and-drop one of the selected pieces to move them all, and it is also possible to extend the selection to a new pieces by draggging-and-dropping this new piece.
+- It is also possible to make a new selection by creating a rectangle with the mouse : click to start the rectangle then move the mouse to extend the rectangle from the starting point. When you release the mouse button, all pieces that intesect with the rectangle become selected.
+
 ## Handle a piece from one of its edges
 ![deplieur-doc-editHoverArete](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/0e9e07b3-a1b4-43c9-b961-cd912d3c1594)
 - When hovering the mouse on an edge, it is highlighted (yellow).
