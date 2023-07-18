@@ -113,6 +113,10 @@ Cette option permet de modifier la hauteur des languettes.
   - combiner avec ALT pour une rotation à 15°
   - combiner avec CTRL pour une rotation à 1°
 
+## Déplacer plusieurs pièces
+- Lorsqu'une sélection est déjà faite, il suffit de glisser-déplacer l'une des pièces sélectionnées pour les déplacer toutes, et il est aussi possible d'étendre la sélection à une nouvelle en glissant-déplaçant cette nouvelle pièce.
+- Il est aussi possible de faire une nouvelle sélection en créant avec la souris un rectangle en cliquant puis glissant pour étendre le rectangle depuis le premier point cliqué, quand vous relâcherez le bouton de la souris toutes les pièces touchées par le rectangle sont alors sélectionnées.
+
 ## Manipuler une pièce à partir d'une arête
 ![deplieur-doc-editHoverArete](https://github.com/gilboonet/Deplieur-CPP/assets/22082873/0e9e07b3-a1b4-43c9-b961-cd912d3c1594)
 - En plaçant le curseur de la souris sur une arête, celle-ci est mise en évidence (jaune).
